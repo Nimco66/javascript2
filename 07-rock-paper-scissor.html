@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>rock paper scissor</title>
+</head>
+<body>
+
+<P>Rock paper scissors</P>
+<button onclick="
+
+  consol.log(computerMove);
+">Rock</button>
+
+
+<script>
+
+let computerMove = '';
+function pickComputerMove() {
+  const randomNumber = math.random();
+  const computerMove = 'rock';
+if (randomNumber >= 0 && randomNumber < 1 / 3) {
+  consol.log('rock');
+ } else if(randomNumber < 2 / 3 ) {
+  const computerMove = 'paper';
+  } else if (randomNumber >= 2 / 3  && randomNumber < 1) {
+    const computerMove = 'scissors';
+  }
+
+  return 'rock';
+
+}
+
+
+
+
+
+</script>
+<button>paper</button>
+<button>scissors</button>
+
+
+
+
+
+
+
+
+
+ 
+    
+</body>
+</html>
